@@ -1,0 +1,56 @@
+﻿Invoice number,Supplier,Line,Description,Quantity,Unit price,Line total,Currency,Source file
+HOS-2026-0141,Harborline Office Supply Co.,1,"Ergonomic mesh chair, graphite",6,214.50,1287.00,USD,01-harborline-clean-usd.pdf
+HOS-2026-0141,Harborline Office Supply Co.,2,Height-adjustable desk frame,4,389.00,1556.00,USD,01-harborline-clean-usd.pdf
+HOS-2026-0141,Harborline Office Supply Co.,3,"A4 copy paper, 5-ream carton",12,27.95,335.40,USD,01-harborline-clean-usd.pdf
+HOS-2026-0141,Harborline Office Supply Co.,4,Whiteboard marker set (12),10,9.80,98.00,USD,01-harborline-clean-usd.pdf
+RE-26-00387,Kessler Feinmechanik GmbH,1,"CNC-Frästeile Aluminium, Serie K4",48,36.20,1737.60,EUR,02-kessler-german-eur.pdf
+RE-26-00387,Kessler Feinmechanik GmbH,2,"Präzisionswelle 12 mm, gehärtet",20,58.75,1175.00,EUR,02-kessler-german-eur.pdf
+RE-26-00387,Kessler Feinmechanik GmbH,3,Einrichtungspauschale,1,240.00,240.00,EUR,02-kessler-german-eur.pdf
+TV/1092,Thornbury & Vale Design Ltd,1,Brand identity workshop,2,850.00,1700.00,GBP,03-thornbury-discount-gbp.pdf
+TV/1092,Thornbury & Vale Design Ltd,2,"Packaging concept, three routes",1,3200.00,3200.00,GBP,03-thornbury-discount-gbp.pdf
+TV/1092,Thornbury & Vale Design Ltd,3,Print-ready artwork,14,95.00,1330.00,GBP,03-thornbury-discount-gbp.pdf
+SRT/25-26/0719,Saffron Route Textiles Pvt Ltd,1,"Handloom cotton fabric, indigo (m)",850,142.00,120700.00,INR,04-saffron-gst-inr.pdf
+SRT/25-26/0719,Saffron Route Textiles Pvt Ltd,2,Block-printed silk stole,120,485.00,58200.00,INR,04-saffron-gst-inr.pdf
+SRT/25-26/0719,Saffron Route Textiles Pvt Ltd,3,Export carton packing,34,65.00,2210.00,INR,04-saffron-gst-inr.pdf
+4471,Juniper Street Coffee Roasters,1,"Whole bean, Ridge Blend 5 lb",8,61.00,488.00,USD,05-juniper-minimal-usd.pdf
+4471,Juniper Street Coffee Roasters,2,"Paper filters, case",2,18.40,36.80,USD,05-juniper-minimal-usd.pdf
+BL-88213,Blackfen Logistics Ltd,1,Pallet haulage Leeds to Dover,18,64.00,1152.00,GBP,06-blackfen-wrong-total-gbp.pdf
+BL-88213,Blackfen Logistics Ltd,2,Tail-lift delivery surcharge,6,22.50,135.00,GBP,06-blackfen-wrong-total-gbp.pdf
+BL-88213,Blackfen Logistics Ltd,3,Overnight secure parking,3,35.00,105.00,GBP,06-blackfen-wrong-total-gbp.pdf
+2026-0555,Ostrava Print Works s.r.o.,1,"Offset print, A5 leaflet (per 1000)",15,38.00,570.00,EUR,07-ostrava-wrong-line-eur.pdf
+2026-0555,Ostrava Print Works s.r.o.,2,Spot varnish finishing,15,12.60,189.00,EUR,07-ostrava-wrong-line-eur.pdf
+2026-0555,Ostrava Print Works s.r.o.,3,Courier to site,1,24.00,24.00,EUR,07-ostrava-wrong-line-eur.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,1,Hex bolt M8 x 40 zinc,31,51.73,1603.63,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,2,Lock washer M8,25,23.38,584.50,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,3,Carriage bolt M10 x 90,10,16.74,167.40,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,4,Wood screw 5 x 60 box,2,29.21,58.42,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,5,Joist hanger 47 mm,34,39.48,1342.32,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,6,Galvanised strap 1 m,40,8.12,324.80,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,7,Masonry anchor 12 mm,23,46.90,1078.70,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,8,Drill bit set HSS,4,61.15,244.60,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,9,Cut-off disc 125 mm,26,15.37,399.62,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,10,Safety goggles clear,30,60.89,1826.70,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,11,Work gloves size L,29,14.37,416.73,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,12,Tape measure 8 m,12,20.99,251.88,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,13,Spirit level 1200 mm,5,10.58,52.90,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,14,Claw hammer 16 oz,10,42.97,429.70,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,15,Pry bar 600 mm,39,6.68,260.52,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,16,Utility knife heavy duty,26,62.62,1628.12,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,17,Blade refill pack,8,25.35,202.80,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,18,Construction adhesive,15,56.73,850.95,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,19,Silicone sealant white,16,60.94,975.04,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,20,Expanding foam 750 ml,28,8.68,243.04,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,21,Sandpaper assorted,19,18.69,355.11,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,22,Paint tray and roller,27,24.53,662.31,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,23,Masking tape 48 mm,23,5.03,115.69,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,24,Dust sheet 4 x 5 m,14,59.56,833.84,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,25,Extension reel 25 m,2,35.18,70.36,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,26,LED site lamp 50 W,5,32.53,162.65,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,27,Padlock keyed alike,33,12.89,425.37,CAD,09-cobalt-multipage-cad.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,28,Tool tote 18 inch,3,20.89,62.67,CAD,09-cobalt-multipage-cad.pdf
+MAW-0926-31,Minato Audio Works,1,Condenser microphone MA-40,3,28600,85800,JPY,10-minato-tax-inclusive-jpy.pdf
+MAW-0926-31,Minato Audio Works,2,Balanced cable 5 m,12,1980,23760,JPY,10-minato-tax-inclusive-jpy.pdf
+MAW-0926-31,Minato Audio Works,3,Bench calibration service,1,16500,16500,JPY,10-minato-tax-inclusive-jpy.pdf
+LF-2026-207,Lumen & Fjord ApS,1,"Pendant lamp, smoked glass",24,132.00,3168.00,EUR,11-lumen-reverse-charge-eur.pdf
+LF-2026-207,Lumen & Fjord ApS,2,Replacement shade,10,41.50,415.00,EUR,11-lumen-reverse-charge-eur.pdf
+LF-2026-207,Lumen & Fjord ApS,3,"Mounting kit, brass",24,17.25,414.00,EUR,11-lumen-reverse-charge-eur.pdf

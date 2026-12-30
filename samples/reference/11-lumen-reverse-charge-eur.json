@@ -1,0 +1,41 @@
+{
+  "file": "invoices/11-lumen-reverse-charge-eur.pdf",
+  "scenario": "Zero-rated VAT, fixed discount, freight",
+  "expected_issues": [],
+  "invoice": {
+    "invoice_number": "LF-2026-207",
+    "supplier_name": "Lumen & Fjord ApS",
+    "supplier_address": "Havnegade 48, 5000 Odense C, Denmark",
+    "customer_name": "Atelier Morgane SARL",
+    "invoice_date": "2026-10-12",
+    "due_date": "2026-11-11",
+    "currency": "EUR",
+    "subtotal": "3997.00",
+    "discount": "250.00",
+    "tax_rate": "0",
+    "tax": "0.00",
+    "shipping": "118.00",
+    "total_amount": "3865.00",
+    "tax_inclusive": false,
+    "line_items": [
+      {
+        "description": "Pendant lamp, smoked glass",
+        "quantity": "24",
+        "unit_price": "132.00",
+        "line_total": "3168.00"
+      },
+      {
+        "description": "Replacement shade",
+        "quantity": "10",
+        "unit_price": "41.50",
+        "line_total": "415.00"
+      },
+      {
+        "description": "Mounting kit, brass",
+        "quantity": "24",
+        "unit_price": "17.25",
+        "line_total": "414.00"
+      }
+    ]
+  }
+}

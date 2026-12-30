@@ -1,0 +1,37 @@
+{
+  "file": "heldout/h04-straitsview-sidebar-sgd.pdf",
+  "scenario": "Stacked sidebar labels, total 10.00 too high",
+  "expected_issues": [
+    "TOTAL_MISMATCH"
+  ],
+  "invoice": {
+    "invoice_number": "SGX-77120",
+    "supplier_name": "Straitsview Cold Chain Pte Ltd",
+    "supplier_address": "31 Jurong Pier Road, Singapore 619158",
+    "customer_name": "Emberleaf Foods",
+    "invoice_date": "2026-05-11",
+    "due_date": "2026-06-10",
+    "currency": "SGD",
+    "subtotal": "916.00",
+    "discount": null,
+    "tax_rate": "9",
+    "tax": "82.44",
+    "shipping": null,
+    "total_amount": "1008.44",
+    "tax_inclusive": false,
+    "line_items": [
+      {
+        "description": "Cold storage, 40 ft reefer",
+        "quantity": "7",
+        "unit_price": "118.00",
+        "line_total": "826.00"
+      },
+      {
+        "description": "Gate handling fee",
+        "quantity": "2",
+        "unit_price": "45.00",
+        "line_total": "90.00"
+      }
+    ]
+  }
+}

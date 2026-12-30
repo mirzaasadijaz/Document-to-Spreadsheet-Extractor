@@ -1,0 +1,41 @@
+{
+  "file": "invoices/04-saffron-gst-inr.pdf",
+  "scenario": "Indian lakh grouping, CGST + SGST",
+  "expected_issues": [],
+  "invoice": {
+    "invoice_number": "SRT/25-26/0719",
+    "supplier_name": "Saffron Route Textiles Pvt Ltd",
+    "supplier_address": "Plot 22, Industrial Estate, Jaipur 302013",
+    "customer_name": "Meridian Lifestyle Stores",
+    "invoice_date": "2026-02-09",
+    "due_date": "2026-03-11",
+    "currency": "INR",
+    "subtotal": "181110.00",
+    "discount": null,
+    "tax_rate": "5.0",
+    "tax": "9055.50",
+    "shipping": null,
+    "total_amount": "190165.50",
+    "tax_inclusive": false,
+    "line_items": [
+      {
+        "description": "Handloom cotton fabric, indigo (m)",
+        "quantity": "850",
+        "unit_price": "142.00",
+        "line_total": "120700.00"
+      },
+      {
+        "description": "Block-printed silk stole",
+        "quantity": "120",
+        "unit_price": "485.00",
+        "line_total": "58200.00"
+      },
+      {
+        "description": "Export carton packing",
+        "quantity": "34",
+        "unit_price": "65.00",
+        "line_total": "2210.00"
+      }
+    ]
+  }
+}

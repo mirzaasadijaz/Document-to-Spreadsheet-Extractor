@@ -1,0 +1,43 @@
+{
+  "file": "invoices/06-blackfen-wrong-total-gbp.pdf",
+  "scenario": "Grand total is 90.00 too high",
+  "expected_issues": [
+    "TOTAL_MISMATCH"
+  ],
+  "invoice": {
+    "invoice_number": "BL-88213",
+    "supplier_name": "Blackfen Logistics Ltd",
+    "supplier_address": "Dock Road, Hull HU9 5PB",
+    "customer_name": "Copperfield Garden Centres",
+    "invoice_date": "2026-06-02",
+    "due_date": "2026-06-16",
+    "currency": "GBP",
+    "subtotal": "1392.00",
+    "discount": null,
+    "tax_rate": "20",
+    "tax": "278.40",
+    "shipping": null,
+    "total_amount": "1760.40",
+    "tax_inclusive": false,
+    "line_items": [
+      {
+        "description": "Pallet haulage Leeds to Dover",
+        "quantity": "18",
+        "unit_price": "64.00",
+        "line_total": "1152.00"
+      },
+      {
+        "description": "Tail-lift delivery surcharge",
+        "quantity": "6",
+        "unit_price": "22.50",
+        "line_total": "135.00"
+      },
+      {
+        "description": "Overnight secure parking",
+        "quantity": "3",
+        "unit_price": "35.00",
+        "line_total": "105.00"
+      }
+    ]
+  }
+}

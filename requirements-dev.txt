@@ -1,0 +1,6 @@
+-r requirements.txt
+fonttools>=4.69   # font subsetting in scripts/generate_samples.py
+httpx>=0.29
+pymupdf-fonts>=1.0
+pytest>=9.2,<10
+ruff>=0.17,<1

@@ -1,0 +1,37 @@
+{
+  "file": "invoices/05-juniper-minimal-usd.pdf",
+  "scenario": "Receipt style, most optional fields missing",
+  "expected_issues": [
+    "CURRENCY_ASSUMED"
+  ],
+  "invoice": {
+    "invoice_number": "4471",
+    "supplier_name": "Juniper Street Coffee Roasters",
+    "supplier_address": null,
+    "customer_name": null,
+    "invoice_date": "2026-05-21",
+    "due_date": null,
+    "currency": "USD",
+    "subtotal": null,
+    "discount": null,
+    "tax_rate": null,
+    "tax": null,
+    "shipping": null,
+    "total_amount": "524.80",
+    "tax_inclusive": false,
+    "line_items": [
+      {
+        "description": "Whole bean, Ridge Blend 5 lb",
+        "quantity": "8",
+        "unit_price": "61.00",
+        "line_total": "488.00"
+      },
+      {
+        "description": "Paper filters, case",
+        "quantity": "2",
+        "unit_price": "18.40",
+        "line_total": "36.80"
+      }
+    ]
+  }
+}

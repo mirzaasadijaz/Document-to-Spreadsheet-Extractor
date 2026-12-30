@@ -1,0 +1,43 @@
+{
+  "file": "invoices/07-ostrava-wrong-line-eur.pdf",
+  "scenario": "One line total does not match quantity x price",
+  "expected_issues": [
+    "LINE_TOTAL_MISMATCH"
+  ],
+  "invoice": {
+    "invoice_number": "2026-0555",
+    "supplier_name": "Ostrava Print Works s.r.o.",
+    "supplier_address": "Tovární 14, 702 00 Ostrava",
+    "customer_name": "Bluebell Events BV",
+    "invoice_date": "2026-07-08",
+    "due_date": "2026-07-22",
+    "currency": "EUR",
+    "subtotal": "792.00",
+    "discount": null,
+    "tax_rate": "21",
+    "tax": "166.32",
+    "shipping": null,
+    "total_amount": "958.32",
+    "tax_inclusive": false,
+    "line_items": [
+      {
+        "description": "Offset print, A5 leaflet (per 1000)",
+        "quantity": "15",
+        "unit_price": "38.00",
+        "line_total": "570.00"
+      },
+      {
+        "description": "Spot varnish finishing",
+        "quantity": "15",
+        "unit_price": "12.60",
+        "line_total": "198.00"
+      },
+      {
+        "description": "Courier to site",
+        "quantity": "1",
+        "unit_price": "24.00",
+        "line_total": "24.00"
+      }
+    ]
+  }
+}

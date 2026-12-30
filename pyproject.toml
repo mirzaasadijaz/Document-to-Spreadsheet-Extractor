@@ -1,0 +1,28 @@
+[project]
+name = "docextract"
+version = "1.0.0"
+description = "Invoice PDFs in, reviewed spreadsheet rows out"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 140
+target-version = "py312"
+extend-exclude = ["data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "S", "SIM"]
+ignore = [
+    "S603",  # the PDF worker is started with a fixed argument list and no shell
+    "SIM102", "SIM105", "SIM114", "SIM905",
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S"]
+"scripts/*" = ["S", "E501"]
+"evaluation/*" = ["S"]
+"docextract/storage.py" = ["S608"]  # column names come from code, never from input

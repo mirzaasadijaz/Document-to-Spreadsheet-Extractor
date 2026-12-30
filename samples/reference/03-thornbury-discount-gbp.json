@@ -1,0 +1,41 @@
+{
+  "file": "invoices/03-thornbury-discount-gbp.pdf",
+  "scenario": "Percentage discount and 20% VAT",
+  "expected_issues": [],
+  "invoice": {
+    "invoice_number": "TV/1092",
+    "supplier_name": "Thornbury & Vale Design Ltd",
+    "supplier_address": "Unit 5, Glasshouse Yard, Bristol BS1 6XN",
+    "customer_name": "Oat & Ember Bakeries",
+    "invoice_date": "2026-04-03",
+    "due_date": "2026-05-03",
+    "currency": "GBP",
+    "subtotal": "6230.00",
+    "discount": "623.00",
+    "tax_rate": "20",
+    "tax": "1121.40",
+    "shipping": null,
+    "total_amount": "6728.40",
+    "tax_inclusive": false,
+    "line_items": [
+      {
+        "description": "Brand identity workshop",
+        "quantity": "2",
+        "unit_price": "850.00",
+        "line_total": "1700.00"
+      },
+      {
+        "description": "Packaging concept, three routes",
+        "quantity": "1",
+        "unit_price": "3200.00",
+        "line_total": "3200.00"
+      },
+      {
+        "description": "Print-ready artwork",
+        "quantity": "14",
+        "unit_price": "95.00",
+        "line_total": "1330.00"
+      }
+    ]
+  }
+}

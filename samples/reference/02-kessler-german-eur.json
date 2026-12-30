@@ -1,0 +1,41 @@
+{
+  "file": "invoices/02-kessler-german-eur.pdf",
+  "scenario": "German labels, comma decimals, 19% VAT",
+  "expected_issues": [],
+  "invoice": {
+    "invoice_number": "RE-26-00387",
+    "supplier_name": "Kessler Feinmechanik GmbH",
+    "supplier_address": "Uferweg 9, 73728 Esslingen",
+    "customer_name": "Nordlicht Robotik AG",
+    "invoice_date": "2026-03-14",
+    "due_date": "2026-04-13",
+    "currency": "EUR",
+    "subtotal": "3152.60",
+    "discount": null,
+    "tax_rate": "19",
+    "tax": "598.99",
+    "shipping": null,
+    "total_amount": "3751.59",
+    "tax_inclusive": false,
+    "line_items": [
+      {
+        "description": "CNC-Frästeile Aluminium, Serie K4",
+        "quantity": "48",
+        "unit_price": "36.20",
+        "line_total": "1737.60"
+      },
+      {
+        "description": "Präzisionswelle 12 mm, gehärtet",
+        "quantity": "20",
+        "unit_price": "58.75",
+        "line_total": "1175.00"
+      },
+      {
+        "description": "Einrichtungspauschale",
+        "quantity": "1",
+        "unit_price": "240.00",
+        "line_total": "240.00"
+      }
+    ]
+  }
+}

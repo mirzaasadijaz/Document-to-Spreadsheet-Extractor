@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      matrix:
+        python: ["3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -r requirements-dev.txt
+      - run: ruff check .
+      - run: pytest
+      - name: Evaluation runs end to end
+        run: python evaluation/evaluate.py --runs 1
+
+  docker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -t docextract .
+      - name: Start and process the samples
+        run: |
+          docker run -d --name app -p 127.0.0.1:8000:8000 docextract
+          for i in $(seq 30); do curl -fs http://127.0.0.1:8000/healthz && break; sleep 1; done
+          curl -fsS -X POST -H 'X-DocExtract: 1' http://127.0.0.1:8000/api/samples
+          for i in $(seq 60); do
+            ready=$(curl -fsS http://127.0.0.1:8000/api/documents | jq .counts.needs_review)
+            [ "$ready" = 12 ] && exit 0
+            sleep 1
+          done
+          docker logs app
+          exit 1

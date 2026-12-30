@@ -1,0 +1,49 @@
+{
+  "file": "invoices/08-harborline-duplicate-usd.pdf",
+  "scenario": "Invoice 01 re-sent in another layout",
+  "expected_issues": [
+    "DUPLICATE_INVOICE"
+  ],
+  "invoice": {
+    "invoice_number": "HOS-2026-0141",
+    "supplier_name": "Harborline Office Supply Co.",
+    "supplier_address": "418 Wharf Street, Portland, ME 04101",
+    "customer_name": "Pinecrest Dental Group",
+    "invoice_date": "2026-01-14",
+    "due_date": "2026-02-13",
+    "currency": "USD",
+    "subtotal": "3276.40",
+    "discount": null,
+    "tax_rate": "5.5",
+    "tax": "180.20",
+    "shipping": null,
+    "total_amount": "3456.60",
+    "tax_inclusive": false,
+    "line_items": [
+      {
+        "description": "Ergonomic mesh chair, graphite",
+        "quantity": "6",
+        "unit_price": "214.50",
+        "line_total": "1287.00"
+      },
+      {
+        "description": "Height-adjustable desk frame",
+        "quantity": "4",
+        "unit_price": "389.00",
+        "line_total": "1556.00"
+      },
+      {
+        "description": "A4 copy paper, 5-ream carton",
+        "quantity": "12",
+        "unit_price": "27.95",
+        "line_total": "335.40"
+      },
+      {
+        "description": "Whiteboard marker set (12)",
+        "quantity": "10",
+        "unit_price": "9.80",
+        "line_total": "98.00"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "file": "heldout/h01-fennimore-hours-usd.pdf",
+  "scenario": "Hourly consulting, no tax",
+  "expected_issues": [],
+  "invoice": {
+    "invoice_number": "A-207",
+    "supplier_name": "Fennimore Research LLC",
+    "supplier_address": "PO Box 1182, Santa Fe, NM 87504",
+    "customer_name": "Bright Harbor Clinics",
+    "invoice_date": "2026-03-02",
+    "due_date": "2026-04-01",
+    "currency": "USD",
+    "subtotal": "7937.50",
+    "discount": null,
+    "tax_rate": null,
+    "tax": null,
+    "shipping": null,
+    "total_amount": "7937.50",
+    "tax_inclusive": false,
+    "line_items": [
+      {
+        "description": "Discovery interviews",
+        "quantity": "12.5",
+        "unit_price": "165.00",
+        "line_total": "2062.50"
+      },
+      {
+        "description": "Service blueprint and findings report",
+        "quantity": "31",
+        "unit_price": "165.00",
+        "line_total": "5115.00"
+      },
+      {
+        "description": "Stakeholder presentation",
+        "quantity": "4",
+        "unit_price": "190.00",
+        "line_total": "760.00"
+      }
+    ]
+  }
+}

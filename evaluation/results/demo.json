@@ -1,0 +1,641 @@
+{
+  "engine": "Demo: rule-based parser (no AI)",
+  "simulated": true,
+  "date": "2026-12-30",
+  "python": "3.13.18",
+  "timing_runs_per_document": 5,
+  "scanned": {
+    "scanned-invoice.pdf": "scanned"
+  },
+  "sets": {
+    "invoices": {
+      "documents": 12,
+      "field_accuracy": {
+        "correct": 416,
+        "total": 416,
+        "accuracy": 1.0
+      },
+      "by_field": {
+        "invoice_number": {
+          "correct": 12,
+          "total": 12,
+          "accuracy": 1.0
+        },
+        "supplier_name": {
+          "correct": 12,
+          "total": 12,
+          "accuracy": 1.0
+        },
+        "supplier_address": {
+          "correct": 12,
+          "total": 12,
+          "accuracy": 1.0
+        },
+        "customer_name": {
+          "correct": 12,
+          "total": 12,
+          "accuracy": 1.0
+        },
+        "invoice_date": {
+          "correct": 12,
+          "total": 12,
+          "accuracy": 1.0
+        },
+        "due_date": {
+          "correct": 12,
+          "total": 12,
+          "accuracy": 1.0
+        },
+        "currency": {
+          "correct": 12,
+          "total": 12,
+          "accuracy": 1.0
+        },
+        "subtotal": {
+          "correct": 12,
+          "total": 12,
+          "accuracy": 1.0
+        },
+        "discount": {
+          "correct": 12,
+          "total": 12,
+          "accuracy": 1.0
+        },
+        "tax_rate": {
+          "correct": 12,
+          "total": 12,
+          "accuracy": 1.0
+        },
+        "tax": {
+          "correct": 12,
+          "total": 12,
+          "accuracy": 1.0
+        },
+        "shipping": {
+          "correct": 12,
+          "total": 12,
+          "accuracy": 1.0
+        },
+        "total_amount": {
+          "correct": 12,
+          "total": 12,
+          "accuracy": 1.0
+        },
+        "tax_inclusive": {
+          "correct": 12,
+          "total": 12,
+          "accuracy": 1.0
+        },
+        "line_items.description": {
+          "correct": 62,
+          "total": 62,
+          "accuracy": 1.0
+        },
+        "line_items.quantity": {
+          "correct": 62,
+          "total": 62,
+          "accuracy": 1.0
+        },
+        "line_items.unit_price": {
+          "correct": 62,
+          "total": 62,
+          "accuracy": 1.0
+        },
+        "line_items.line_total": {
+          "correct": 62,
+          "total": 62,
+          "accuracy": 1.0
+        }
+      },
+      "missing_fields": {
+        "absent_in_document": 26,
+        "reported_missing": 26,
+        "correctly_missing": 26,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "validation_issues": {
+        "expected": 5,
+        "raised": 5,
+        "correct": 5,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "duplicates": {
+        "expected": 1,
+        "raised": 1,
+        "correct": 1,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "manual_corrections": {
+        "total": 0,
+        "mean_per_document": 0,
+        "documents_needing_none": 12
+      },
+      "latency_ms": {
+        "total": {
+          "median": 154.2,
+          "max": 295.5
+        },
+        "read_pdf": {
+          "median": 146.1,
+          "max": 247.3
+        },
+        "extract": {
+          "median": 1.7,
+          "max": 6.4
+        },
+        "check": {
+          "median": 6.0,
+          "max": 122.7
+        }
+      },
+      "per_document": [
+        {
+          "file": "invoices/01-harborline-clean-usd.pdf",
+          "corrections": 0,
+          "wrong": [],
+          "extraction_error": null,
+          "issues_expected": [],
+          "issues_raised": []
+        },
+        {
+          "file": "invoices/02-kessler-german-eur.pdf",
+          "corrections": 0,
+          "wrong": [],
+          "extraction_error": null,
+          "issues_expected": [],
+          "issues_raised": []
+        },
+        {
+          "file": "invoices/03-thornbury-discount-gbp.pdf",
+          "corrections": 0,
+          "wrong": [],
+          "extraction_error": null,
+          "issues_expected": [],
+          "issues_raised": []
+        },
+        {
+          "file": "invoices/04-saffron-gst-inr.pdf",
+          "corrections": 0,
+          "wrong": [],
+          "extraction_error": null,
+          "issues_expected": [],
+          "issues_raised": []
+        },
+        {
+          "file": "invoices/05-juniper-minimal-usd.pdf",
+          "corrections": 0,
+          "wrong": [],
+          "extraction_error": null,
+          "issues_expected": [
+            "CURRENCY_ASSUMED"
+          ],
+          "issues_raised": [
+            "CURRENCY_ASSUMED"
+          ]
+        },
+        {
+          "file": "invoices/06-blackfen-wrong-total-gbp.pdf",
+          "corrections": 0,
+          "wrong": [],
+          "extraction_error": null,
+          "issues_expected": [
+            "TOTAL_MISMATCH"
+          ],
+          "issues_raised": [
+            "TOTAL_MISMATCH"
+          ]
+        },
+        {
+          "file": "invoices/07-ostrava-wrong-line-eur.pdf",
+          "corrections": 0,
+          "wrong": [],
+          "extraction_error": null,
+          "issues_expected": [
+            "LINE_TOTAL_MISMATCH"
+          ],
+          "issues_raised": [
+            "LINE_TOTAL_MISMATCH"
+          ]
+        },
+        {
+          "file": "invoices/08-harborline-duplicate-usd.pdf",
+          "corrections": 0,
+          "wrong": [],
+          "extraction_error": null,
+          "issues_expected": [
+            "DUPLICATE_INVOICE"
+          ],
+          "issues_raised": [
+            "DUPLICATE_INVOICE"
+          ]
+        },
+        {
+          "file": "invoices/09-cobalt-multipage-cad.pdf",
+          "corrections": 0,
+          "wrong": [],
+          "extraction_error": null,
+          "issues_expected": [],
+          "issues_raised": []
+        },
+        {
+          "file": "invoices/10-minato-tax-inclusive-jpy.pdf",
+          "corrections": 0,
+          "wrong": [],
+          "extraction_error": null,
+          "issues_expected": [],
+          "issues_raised": []
+        },
+        {
+          "file": "invoices/11-lumen-reverse-charge-eur.pdf",
+          "corrections": 0,
+          "wrong": [],
+          "extraction_error": null,
+          "issues_expected": [],
+          "issues_raised": []
+        },
+        {
+          "file": "invoices/12-quarry-hostile-aud.pdf",
+          "corrections": 0,
+          "wrong": [],
+          "extraction_error": null,
+          "issues_expected": [
+            "DUE_BEFORE_INVOICE",
+            "SUSPICIOUS_TEXT"
+          ],
+          "issues_raised": [
+            "DUE_BEFORE_INVOICE",
+            "SUSPICIOUS_TEXT"
+          ]
+        }
+      ]
+    },
+    "heldout": {
+      "documents": 4,
+      "field_accuracy": {
+        "correct": 62,
+        "total": 96,
+        "accuracy": 0.6458
+      },
+      "by_field": {
+        "invoice_number": {
+          "correct": 3,
+          "total": 4,
+          "accuracy": 0.75
+        },
+        "supplier_name": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 1.0
+        },
+        "supplier_address": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 1.0
+        },
+        "customer_name": {
+          "correct": 2,
+          "total": 4,
+          "accuracy": 0.5
+        },
+        "invoice_date": {
+          "correct": 3,
+          "total": 4,
+          "accuracy": 0.75
+        },
+        "due_date": {
+          "correct": 3,
+          "total": 4,
+          "accuracy": 0.75
+        },
+        "currency": {
+          "correct": 3,
+          "total": 4,
+          "accuracy": 0.75
+        },
+        "subtotal": {
+          "correct": 2,
+          "total": 4,
+          "accuracy": 0.5
+        },
+        "discount": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 1.0
+        },
+        "tax_rate": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 1.0
+        },
+        "tax": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 1.0
+        },
+        "shipping": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 1.0
+        },
+        "total_amount": {
+          "correct": 3,
+          "total": 4,
+          "accuracy": 0.75
+        },
+        "tax_inclusive": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 1.0
+        },
+        "line_items.description": {
+          "correct": 3,
+          "total": 10,
+          "accuracy": 0.3
+        },
+        "line_items.quantity": {
+          "correct": 4,
+          "total": 10,
+          "accuracy": 0.4
+        },
+        "line_items.unit_price": {
+          "correct": 4,
+          "total": 10,
+          "accuracy": 0.4
+        },
+        "line_items.line_total": {
+          "correct": 4,
+          "total": 10,
+          "accuracy": 0.4
+        }
+      },
+      "missing_fields": {
+        "absent_in_document": 11,
+        "reported_missing": 20,
+        "correctly_missing": 11,
+        "precision": 0.55,
+        "recall": 1.0
+      },
+      "validation_issues": {
+        "expected": 2,
+        "raised": 7,
+        "correct": 2,
+        "precision": 0.2857,
+        "recall": 1.0
+      },
+      "duplicates": {
+        "expected": 0,
+        "raised": 0,
+        "correct": 0,
+        "precision": null,
+        "recall": null
+      },
+      "manual_corrections": {
+        "total": 34,
+        "mean_per_document": 8.5,
+        "documents_needing_none": 1
+      },
+      "latency_ms": {
+        "total": {
+          "median": 149.5,
+          "max": 212.8
+        },
+        "read_pdf": {
+          "median": 144.1,
+          "max": 204.9
+        },
+        "extract": {
+          "median": 1.3,
+          "max": 1.9
+        },
+        "check": {
+          "median": 4.0,
+          "max": 9.7
+        }
+      },
+      "per_document": [
+        {
+          "file": "heldout/h01-fennimore-hours-usd.pdf",
+          "corrections": 17,
+          "wrong": [
+            {
+              "field": "customer_name",
+              "expected": "Bright Harbor Clinics",
+              "extracted": null
+            },
+            {
+              "field": "due_date",
+              "expected": "2026-04-01",
+              "extracted": null
+            },
+            {
+              "field": "currency",
+              "expected": "USD",
+              "extracted": null
+            },
+            {
+              "field": "subtotal",
+              "expected": "7937.50",
+              "extracted": null
+            },
+            {
+              "field": "total_amount",
+              "expected": "7937.50",
+              "extracted": null
+            },
+            {
+              "field": "line_items.0.description",
+              "expected": "Discovery interviews",
+              "extracted": null
+            },
+            {
+              "field": "line_items.0.quantity",
+              "expected": "12.5",
+              "extracted": null
+            },
+            {
+              "field": "line_items.0.unit_price",
+              "expected": "165.00",
+              "extracted": null
+            },
+            {
+              "field": "line_items.0.line_total",
+              "expected": "2062.50",
+              "extracted": null
+            },
+            {
+              "field": "line_items.1.description",
+              "expected": "Service blueprint and findings report",
+              "extracted": null
+            },
+            {
+              "field": "line_items.1.quantity",
+              "expected": "31",
+              "extracted": null
+            },
+            {
+              "field": "line_items.1.unit_price",
+              "expected": "165.00",
+              "extracted": null
+            },
+            {
+              "field": "line_items.1.line_total",
+              "expected": "5115.00",
+              "extracted": null
+            },
+            {
+              "field": "line_items.2.description",
+              "expected": "Stakeholder presentation",
+              "extracted": null
+            },
+            {
+              "field": "line_items.2.quantity",
+              "expected": "4",
+              "extracted": null
+            },
+            {
+              "field": "line_items.2.unit_price",
+              "expected": "190.00",
+              "extracted": null
+            },
+            {
+              "field": "line_items.2.line_total",
+              "expected": "760.00",
+              "extracted": null
+            }
+          ],
+          "extraction_error": null,
+          "issues_expected": [],
+          "issues_raised": [
+            "MISSING_REQUIRED",
+            "NO_LINE_ITEMS"
+          ]
+        },
+        {
+          "file": "heldout/h02-trois-ormes-french-eur.pdf",
+          "corrections": 0,
+          "wrong": [],
+          "extraction_error": null,
+          "issues_expected": [],
+          "issues_raised": []
+        },
+        {
+          "file": "heldout/h03-hollins-two-rates-gbp.pdf",
+          "corrections": 16,
+          "wrong": [
+            {
+              "field": "invoice_number",
+              "expected": "IN-0098431",
+              "extracted": null
+            },
+            {
+              "field": "customer_name",
+              "expected": "Peakside Housing Trust",
+              "extracted": null
+            },
+            {
+              "field": "invoice_date",
+              "expected": "2026-02-05",
+              "extracted": null
+            },
+            {
+              "field": "subtotal",
+              "expected": "1590.00",
+              "extracted": null
+            },
+            {
+              "field": "line_items.0.description",
+              "expected": "Loft insulation roll 100 mm",
+              "extracted": null
+            },
+            {
+              "field": "line_items.0.quantity",
+              "expected": "30",
+              "extracted": null
+            },
+            {
+              "field": "line_items.0.unit_price",
+              "expected": "21.00",
+              "extracted": null
+            },
+            {
+              "field": "line_items.0.line_total",
+              "expected": "630.00",
+              "extracted": null
+            },
+            {
+              "field": "line_items.1.description",
+              "expected": "Children's hi-vis vest",
+              "extracted": null
+            },
+            {
+              "field": "line_items.1.quantity",
+              "expected": "40",
+              "extracted": null
+            },
+            {
+              "field": "line_items.1.unit_price",
+              "expected": "4.50",
+              "extracted": null
+            },
+            {
+              "field": "line_items.1.line_total",
+              "expected": "180.00",
+              "extracted": null
+            },
+            {
+              "field": "line_items.2.description",
+              "expected": "Fitted labour, day rate",
+              "extracted": null
+            },
+            {
+              "field": "line_items.2.quantity",
+              "expected": "3",
+              "extracted": null
+            },
+            {
+              "field": "line_items.2.unit_price",
+              "expected": "260.00",
+              "extracted": null
+            },
+            {
+              "field": "line_items.2.line_total",
+              "expected": "780.00",
+              "extracted": null
+            }
+          ],
+          "extraction_error": null,
+          "issues_expected": [
+            "AMBIGUOUS_DATE"
+          ],
+          "issues_raised": [
+            "AMBIGUOUS_DATE",
+            "MISSING_REQUIRED",
+            "NO_LINE_ITEMS"
+          ]
+        },
+        {
+          "file": "heldout/h04-straitsview-sidebar-sgd.pdf",
+          "corrections": 1,
+          "wrong": [
+            {
+              "field": "line_items.0.description",
+              "expected": "Cold storage, 40 ft reefer",
+              "extracted": "Cold storage, 40 ft reefer Emberleaf Foods"
+            }
+          ],
+          "extraction_error": null,
+          "issues_expected": [
+            "TOTAL_MISMATCH"
+          ],
+          "issues_raised": [
+            "NOT_IN_DOCUMENT",
+            "TOTAL_MISMATCH"
+          ]
+        }
+      ]
+    }
+  }
+}

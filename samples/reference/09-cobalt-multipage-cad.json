@@ -1,0 +1,191 @@
+{
+  "file": "invoices/09-cobalt-multipage-cad.pdf",
+  "scenario": "28 line items over two pages, GST + PST, shipping",
+  "expected_issues": [],
+  "invoice": {
+    "invoice_number": "CRH-104882",
+    "supplier_name": "Cobalt Ridge Hardware Inc.",
+    "supplier_address": "2300 Quarry Road, Kelowna, BC V1Y 9Z1",
+    "customer_name": "Larkspur Homes",
+    "invoice_date": "2026-08-17",
+    "due_date": "2026-09-16",
+    "currency": "CAD",
+    "subtotal": "15630.37",
+    "discount": null,
+    "tax_rate": "12",
+    "tax": "1875.65",
+    "shipping": "85.00",
+    "total_amount": "17591.02",
+    "tax_inclusive": false,
+    "line_items": [
+      {
+        "description": "Hex bolt M8 x 40 zinc",
+        "quantity": "31",
+        "unit_price": "51.73",
+        "line_total": "1603.63"
+      },
+      {
+        "description": "Lock washer M8",
+        "quantity": "25",
+        "unit_price": "23.38",
+        "line_total": "584.50"
+      },
+      {
+        "description": "Carriage bolt M10 x 90",
+        "quantity": "10",
+        "unit_price": "16.74",
+        "line_total": "167.40"
+      },
+      {
+        "description": "Wood screw 5 x 60 box",
+        "quantity": "2",
+        "unit_price": "29.21",
+        "line_total": "58.42"
+      },
+      {
+        "description": "Joist hanger 47 mm",
+        "quantity": "34",
+        "unit_price": "39.48",
+        "line_total": "1342.32"
+      },
+      {
+        "description": "Galvanised strap 1 m",
+        "quantity": "40",
+        "unit_price": "8.12",
+        "line_total": "324.80"
+      },
+      {
+        "description": "Masonry anchor 12 mm",
+        "quantity": "23",
+        "unit_price": "46.90",
+        "line_total": "1078.70"
+      },
+      {
+        "description": "Drill bit set HSS",
+        "quantity": "4",
+        "unit_price": "61.15",
+        "line_total": "244.60"
+      },
+      {
+        "description": "Cut-off disc 125 mm",
+        "quantity": "26",
+        "unit_price": "15.37",
+        "line_total": "399.62"
+      },
+      {
+        "description": "Safety goggles clear",
+        "quantity": "30",
+        "unit_price": "60.89",
+        "line_total": "1826.70"
+      },
+      {
+        "description": "Work gloves size L",
+        "quantity": "29",
+        "unit_price": "14.37",
+        "line_total": "416.73"
+      },
+      {
+        "description": "Tape measure 8 m",
+        "quantity": "12",
+        "unit_price": "20.99",
+        "line_total": "251.88"
+      },
+      {
+        "description": "Spirit level 1200 mm",
+        "quantity": "5",
+        "unit_price": "10.58",
+        "line_total": "52.90"
+      },
+      {
+        "description": "Claw hammer 16 oz",
+        "quantity": "10",
+        "unit_price": "42.97",
+        "line_total": "429.70"
+      },
+      {
+        "description": "Pry bar 600 mm",
+        "quantity": "39",
+        "unit_price": "6.68",
+        "line_total": "260.52"
+      },
+      {
+        "description": "Utility knife heavy duty",
+        "quantity": "26",
+        "unit_price": "62.62",
+        "line_total": "1628.12"
+      },
+      {
+        "description": "Blade refill pack",
+        "quantity": "8",
+        "unit_price": "25.35",
+        "line_total": "202.80"
+      },
+      {
+        "description": "Construction adhesive",
+        "quantity": "15",
+        "unit_price": "56.73",
+        "line_total": "850.95"
+      },
+      {
+        "description": "Silicone sealant white",
+        "quantity": "16",
+        "unit_price": "60.94",
+        "line_total": "975.04"
+      },
+      {
+        "description": "Expanding foam 750 ml",
+        "quantity": "28",
+        "unit_price": "8.68",
+        "line_total": "243.04"
+      },
+      {
+        "description": "Sandpaper assorted",
+        "quantity": "19",
+        "unit_price": "18.69",
+        "line_total": "355.11"
+      },
+      {
+        "description": "Paint tray and roller",
+        "quantity": "27",
+        "unit_price": "24.53",
+        "line_total": "662.31"
+      },
+      {
+        "description": "Masking tape 48 mm",
+        "quantity": "23",
+        "unit_price": "5.03",
+        "line_total": "115.69"
+      },
+      {
+        "description": "Dust sheet 4 x 5 m",
+        "quantity": "14",
+        "unit_price": "59.56",
+        "line_total": "833.84"
+      },
+      {
+        "description": "Extension reel 25 m",
+        "quantity": "2",
+        "unit_price": "35.18",
+        "line_total": "70.36"
+      },
+      {
+        "description": "LED site lamp 50 W",
+        "quantity": "5",
+        "unit_price": "32.53",
+        "line_total": "162.65"
+      },
+      {
+        "description": "Padlock keyed alike",
+        "quantity": "33",
+        "unit_price": "12.89",
+        "line_total": "425.37"
+      },
+      {
+        "description": "Tool tote 18 inch",
+        "quantity": "3",
+        "unit_price": "20.89",
+        "line_total": "62.67"
+      }
+    ]
+  }
+}

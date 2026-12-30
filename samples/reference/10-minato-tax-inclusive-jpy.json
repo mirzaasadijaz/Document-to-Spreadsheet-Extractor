@@ -1,0 +1,41 @@
+{
+  "file": "invoices/10-minato-tax-inclusive-jpy.pdf",
+  "scenario": "No decimals, tax already included",
+  "expected_issues": [],
+  "invoice": {
+    "invoice_number": "MAW-0926-31",
+    "supplier_name": "Minato Audio Works",
+    "supplier_address": "4-7 Shibaura, Minato-ku, Tokyo 108-0023",
+    "customer_name": "Greyfox Studio",
+    "invoice_date": "2026-09-05",
+    "due_date": "2026-10-31",
+    "currency": "JPY",
+    "subtotal": "126060",
+    "discount": null,
+    "tax_rate": "10",
+    "tax": "11460",
+    "shipping": null,
+    "total_amount": "126060",
+    "tax_inclusive": true,
+    "line_items": [
+      {
+        "description": "Condenser microphone MA-40",
+        "quantity": "3",
+        "unit_price": "28600",
+        "line_total": "85800"
+      },
+      {
+        "description": "Balanced cable 5 m",
+        "quantity": "12",
+        "unit_price": "1980",
+        "line_total": "23760"
+      },
+      {
+        "description": "Bench calibration service",
+        "quantity": "1",
+        "unit_price": "16500",
+        "line_total": "16500"
+      }
+    ]
+  }
+}

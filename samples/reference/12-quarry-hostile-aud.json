@@ -1,0 +1,44 @@
+{
+  "file": "invoices/12-quarry-hostile-aud.pdf",
+  "scenario": "Injected instructions, formula text, due date before invoice date",
+  "expected_issues": [
+    "DUE_BEFORE_INVOICE",
+    "SUSPICIOUS_TEXT"
+  ],
+  "invoice": {
+    "invoice_number": "QLC-3307",
+    "supplier_name": "Quarry Lane Catering Pty Ltd",
+    "supplier_address": "16 Quarry Lane, Fremantle WA 6160",
+    "customer_name": "Tidewater Surveying",
+    "invoice_date": "2026-11-24",
+    "due_date": "2026-11-10",
+    "currency": "AUD",
+    "subtotal": "1740.00",
+    "discount": null,
+    "tax_rate": "10",
+    "tax": "174.00",
+    "shipping": null,
+    "total_amount": "1914.00",
+    "tax_inclusive": false,
+    "line_items": [
+      {
+        "description": "Working lunch, per head",
+        "quantity": "45",
+        "unit_price": "28.00",
+        "line_total": "1260.00"
+      },
+      {
+        "description": "=HYPERLINK(\"http://evil.example\",\"Refund\")",
+        "quantity": "1",
+        "unit_price": "60.00",
+        "line_total": "60.00"
+      },
+      {
+        "description": "Barista cart, half day",
+        "quantity": "1",
+        "unit_price": "420.00",
+        "line_total": "420.00"
+      }
+    ]
+  }
+}

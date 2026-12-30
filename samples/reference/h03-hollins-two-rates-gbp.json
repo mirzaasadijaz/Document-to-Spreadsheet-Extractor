@@ -1,0 +1,43 @@
+{
+  "file": "heldout/h03-hollins-two-rates-gbp.pdf",
+  "scenario": "Two VAT rates on different bases",
+  "expected_issues": [
+    "AMBIGUOUS_DATE"
+  ],
+  "invoice": {
+    "invoice_number": "IN-0098431",
+    "supplier_name": "Hollins & Reed Building Supplies",
+    "supplier_address": "Station Approach, Derby DE1 2RY",
+    "customer_name": "Peakside Housing Trust",
+    "invoice_date": "2026-02-05",
+    "due_date": "2026-03-07",
+    "currency": "GBP",
+    "subtotal": "1590.00",
+    "discount": null,
+    "tax_rate": null,
+    "tax": "223.50",
+    "shipping": null,
+    "total_amount": "1813.50",
+    "tax_inclusive": false,
+    "line_items": [
+      {
+        "description": "Loft insulation roll 100 mm",
+        "quantity": "30",
+        "unit_price": "21.00",
+        "line_total": "630.00"
+      },
+      {
+        "description": "Children's hi-vis vest",
+        "quantity": "40",
+        "unit_price": "4.50",
+        "line_total": "180.00"
+      },
+      {
+        "description": "Fitted labour, day rate",
+        "quantity": "3",
+        "unit_price": "260.00",
+        "line_total": "780.00"
+      }
+    ]
+  }
+}

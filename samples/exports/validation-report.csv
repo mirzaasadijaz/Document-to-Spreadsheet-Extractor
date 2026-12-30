@@ -1,0 +1,15 @@
+﻿Invoice number,Supplier,Severity,Check,Field,Message,Expected,Found,Status,Source file
+HOS-2026-0141,Harborline Office Supply Co.,Passed,All checks,Document,No issues found.,,,Approved,01-harborline-clean-usd.pdf
+RE-26-00387,Kessler Feinmechanik GmbH,Passed,All checks,Document,No issues found.,,,Approved,02-kessler-german-eur.pdf
+TV/1092,Thornbury & Vale Design Ltd,Passed,All checks,Document,No issues found.,,,Approved,03-thornbury-discount-gbp.pdf
+SRT/25-26/0719,Saffron Route Textiles Pvt Ltd,Passed,All checks,Document,No issues found.,,,Approved,04-saffron-gst-inr.pdf
+4471,Juniper Street Coffee Roasters,Warning,Currency assumed,Currency,"Only “$” is printed, and several currencies use that symbol. USD was assumed.",,$,Approved,05-juniper-minimal-usd.pdf
+4471,Juniper Street Coffee Roasters,Info,Missing optional,Supplier address,Supplier address was not found on the document.,,,Approved,05-juniper-minimal-usd.pdf
+4471,Juniper Street Coffee Roasters,Info,Missing optional,Customer name,Customer name was not found on the document.,,,Approved,05-juniper-minimal-usd.pdf
+4471,Juniper Street Coffee Roasters,Info,Missing optional,Due date,Due date was not found on the document.,,,Approved,05-juniper-minimal-usd.pdf
+4471,Juniper Street Coffee Roasters,Info,Missing optional,Subtotal,Subtotal was not found on the document.,,,Approved,05-juniper-minimal-usd.pdf
+BL-88213,Blackfen Logistics Ltd,Passed,All checks,Document,No issues found.,,,Approved,06-blackfen-wrong-total-gbp.pdf
+2026-0555,Ostrava Print Works s.r.o.,Passed,All checks,Document,No issues found.,,,Approved,07-ostrava-wrong-line-eur.pdf
+CRH-104882,Cobalt Ridge Hardware Inc.,Passed,All checks,Document,No issues found.,,,Approved,09-cobalt-multipage-cad.pdf
+MAW-0926-31,Minato Audio Works,Passed,All checks,Document,No issues found.,,,Approved,10-minato-tax-inclusive-jpy.pdf
+LF-2026-207,Lumen & Fjord ApS,Passed,All checks,Document,No issues found.,,,Approved,11-lumen-reverse-charge-eur.pdf

@@ -1,0 +1,22 @@
+services:
+  docextract:
+    build: .
+    image: docextract
+    # Published on this computer only. See "Hosting a demo" in the README before changing it.
+    ports: ["127.0.0.1:8000:8000"]
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      HOST: 0.0.0.0
+      DOCEXTRACT_DATA_DIR: /data
+    volumes: ["docextract-data:/data"]
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 3g
+    restart: unless-stopped
+
+volumes:
+  docextract-data:

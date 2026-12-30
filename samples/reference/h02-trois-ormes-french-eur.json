@@ -1,0 +1,35 @@
+{
+  "file": "heldout/h02-trois-ormes-french-eur.pdf",
+  "scenario": "French labels, space grouping",
+  "expected_issues": [],
+  "invoice": {
+    "invoice_number": "F2026-118",
+    "supplier_name": "Domaine des Trois Ormes SARL",
+    "supplier_address": "7 chemin du Lavoir, 21200 Beaune",
+    "customer_name": "Hôtel Belvédère",
+    "invoice_date": "2026-06-18",
+    "due_date": "2026-07-18",
+    "currency": "EUR",
+    "subtotal": "2336.70",
+    "discount": null,
+    "tax_rate": "20",
+    "tax": "467.34",
+    "shipping": null,
+    "total_amount": "2804.04",
+    "tax_inclusive": false,
+    "line_items": [
+      {
+        "description": "Caisse de Crémant brut (6 bt.)",
+        "quantity": "18",
+        "unit_price": "74.40",
+        "line_total": "1339.20"
+      },
+      {
+        "description": "Coffret dégustation",
+        "quantity": "25",
+        "unit_price": "39.90",
+        "line_total": "997.50"
+      }
+    ]
+  }
+}
